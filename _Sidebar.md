@@ -1,6 +1,6 @@
-* Welcome
+* [Welcome](https://github.com/OpenSourceDiabetic/CLIP/wiki)
 
-* About
+* [About](https://github.com/OpenSourceDiabetic/CLIP/wiki/About)
 
 * Contributing
 
